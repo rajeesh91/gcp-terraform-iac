@@ -1,9 +1,9 @@
 terraform {
   cloud {
-    organization = "my-org"
+    organization = "Kyndryl-Terraform-Learn"
 
     workspaces {
-      name = "gcp-oidc-workspace"
+      name = "gcp-terraform-iac"
     }
   }
 
